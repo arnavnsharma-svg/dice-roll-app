@@ -15,10 +15,6 @@ This project demonstrates the use of Stateful Widgets, asset images, random numb
 
 📱 Clean and responsive UI
 
-📸 Screenshots (Optional)
-
-Add your screenshots here:
-
 <img width="347" height="730" alt="image" src="https://github.com/user-attachments/assets/28d6d8e8-dff9-4254-a64e-edca52cfd2e7" />
 
 <img width="369" height="737" alt="Image 1" src="https://github.com/user-attachments/assets/334b48ec-a126-449e-bb62-444b4e46045f" />
